@@ -1,7 +1,7 @@
 # Fill in the three blanks, then save this file.
-FROM ______(1)______
+FROM python:3.12-slim
 WORKDIR /app
 COPY requirements.txt .
-RUN pip install -r ______(2)______
+RUN pip install -r requirements.txt
 COPY . .
-CMD ["python", "______(3)______"]
+CMD ["python", "report.py"]
